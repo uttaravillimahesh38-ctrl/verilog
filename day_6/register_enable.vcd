@@ -1,0 +1,79 @@
+$date
+	Wed Dec 30 10:49:23 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module register_enable_tb $end
+$var wire 4 ! data_out [3:0] $end
+$var reg 1 " clk $end
+$var reg 4 # data_in [3:0] $end
+$var reg 1 $ en $end
+$var reg 1 % rst $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 4 & data_in [3:0] $end
+$var wire 1 $ en $end
+$var wire 1 % rst $end
+$var reg 4 ' data_out [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 '
+b0 &
+1%
+0$
+b0 #
+0"
+b0 !
+$end
+#5
+1"
+#10
+0"
+#12
+0%
+#15
+1"
+#20
+b1010 #
+b1010 &
+1$
+0"
+#25
+b1010 !
+b1010 '
+1"
+#30
+b1111 #
+b1111 &
+0$
+0"
+#35
+1"
+#40
+b101 #
+b101 &
+1$
+0"
+#45
+b101 !
+b101 '
+1"
+#50
+b0 #
+b0 &
+0$
+0"
+#55
+1"
+#60
+0"
